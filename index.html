@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f6">
+  <meta name="description" content="GULI_AI — your smart AI assistant">
+  <title>GULI_AI — Smart Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">✿</div>
+        <span>GULI_AI</span>
+      </div>
+
+      <button class="new-chat" id="newChat">
+        <span>＋</span> New Chat
+      </button>
+
+      <div class="history-title">RECENT CHATS</div>
+      <div id="history" class="history">
+        <p class="empty-history">Your chats will appear here.</p>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="status"><span></span> AI Assistant</div>
+        <p>GULI_AI v1.0</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="header">
+        <button class="menu-btn" id="menuBtn">☰</button>
+        <div class="header-title">
+          <strong>GULI_AI</strong>
+          <span>Smart AI Assistant</span>
+        </div>
+        <div class="online"><span></span> Online</div>
+      </header>
+
+      <section class="chat" id="chat">
+        <div class="welcome" id="welcome">
+          <div class="welcome-logo">✿</div>
+          <h1>Hello, I'm <span>GULI_AI</span></h1>
+          <p>Your intelligent assistant. What can I help you with today?</p>
+
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Menga yangi loyiha g‘oyasini ber">
+              <span>💡</span>
+              <strong>Creative ideas</strong>
+              <small>Explore new ideas</small>
+            </button>
+            <button class="suggestion" data-prompt="Menga dasturlashni o‘rgat">
+              <span>💻</span>
+              <strong>Programming</strong>
+              <small>Learn and build</small>
+            </button>
+            <button class="suggestion" data-prompt="Menga matn yozishda yordam ber">
+              <span>✍️</span>
+              <strong>Writing</strong>
+              <small>Create better text</small>
+            </button>
+            <button class="suggestion" data-prompt="Quyidagi matnni ingliz tiliga tarjima qil">
+              <span>🌍</span>
+              <strong>Translation</strong>
+              <small>Translate languages</small>
+            </button>
+          </div>
+        </div>
+
+        <div id="messages" class="messages"></div>
+      </section>
+
+      <footer class="composer-area">
+        <form id="chatForm" class="composer">
+          <textarea id="userInput" rows="1"
+            placeholder="Message GULI_AI..." maxlength="4000"></textarea>
+          <button type="submit" id="sendBtn" aria-label="Send">➤</button>
+        </form>
+        <p class="disclaimer">GULI_AI can make mistakes. Check important information.</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
